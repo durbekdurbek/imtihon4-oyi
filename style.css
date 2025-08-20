@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #051a52;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    cursor: pointer;
+  }
+  
+  .nimadir {
+    background: #690808;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 10px 25px 10px 15px rgba(102, 106, 5, 0.4);
+  }
+  
+  .time-box {
+    display: flex;
+    align-items: center;
+    color: white;
+  }
+  
+  .unit {
+    background: #f71212;
+    padding: 20px;
+    margin: 0 5px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 70px;
+  }
+  
+  .unit span {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .unit label {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 5px;
+  }
+  
+  .colon {
+    font-size: 28px;
+    margin: 0 5px;
+    color: #0d0808;
+  }
+  
+  .ampm {
+    margin-left: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+  }
+  
